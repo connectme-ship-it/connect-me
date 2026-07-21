@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: connect-me-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGO_URI
+        scope: build
+        value: ${MONGO_URI}
+      - key: JWT_SECRET
+        scope: build
+        value: ${JWT_SECRET}
+      - key: GOOGLE_CLIENT_ID
+        scope: build
+        value: ${GOOGLE_CLIENT_ID}
+      - key: GOOGLE_CLIENT_SECRET
+        scope: build
+        value: ${GOOGLE_CLIENT_SECRET}
+      - key: ADSENSE_PUBLISHER_ID
+        scope: build
+        value: ${ADSENSE_PUBLISHER_ID}
+      - key: FRONTEND_URL
+        scope: build
+        value: ${FRONTEND_URL}
+      - key: NODE_ENV
+        scope: build
+        value: production
