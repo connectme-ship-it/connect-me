@@ -1,0 +1,131 @@
+.video-call-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #000;
+}
+
+.video-call-start {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.start-content {
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 500px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.start-content h2 {
+  color: #667eea;
+  margin-bottom: 15px;
+}
+
+.start-content p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.start-button {
+  padding: 15px 30px;
+  font-size: 18px;
+}
+
+.searching-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.searching-content {
+  text-align: center;
+  color: white;
+}
+
+.spinner {
+  border: 4px solid #667eea;
+  border-top: 4px solid transparent;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.searching-content h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.searching-content p {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.video-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 10px;
+}
+
+.video-box {
+  position: relative;
+  background: #333;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.video-box video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-box p {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.call-controls {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: #222;
+}
+
+.button-danger {
+  background-color: #f44336;
+  color: white;
+  padding: 15px 30px;
+  font-size: 16px;
+}
+
+.button-danger:hover {
+  background-color: #d32f2f;
+}
